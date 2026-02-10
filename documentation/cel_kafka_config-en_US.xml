@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE docs SYSTEM "appdocsxml.dtd">
+<docs xmlns:xi="http://www.w3.org/2001/XInclude">
+        <configInfo name="cel_kafka" language="en_US">
+                <synopsis>Kafka CEL Backend</synopsis>
+                <description>
+                        <para>This module sends CEL records to Apache Kafka.</para>
+                </description>
+                <configFile name="cel_kafka.conf">
+                        <configObject name="global">
+                                <synopsis>Global configuration settings</synopsis>
+                                <configOption name="connection">
+                                        <synopsis>Name of the connection from kafka.conf to use</synopsis>
+                                        <description>
+                                                <para>Specifies the name of the connection from kafka.conf to use</para>
+                                        </description>
+                                </configOption>
+                                <configOption name="topic">
+                                        <synopsis>Name of the topic to publish to</synopsis>
+                                        <description>
+                                                <para>Defaults to asterisk_cel</para>
+                                        </description>
+                                </configOption>
+                                <configOption name="key">
+                                        <synopsis>CEL field to use as Kafka message key</synopsis>
+                                        <description>
+                                                <para>Name of the CEL field whose value is sent as
+                                                the Kafka message key for partitioning. Valid values:
+                                                uniqueid, linkedid, channel, accountcode,
+                                                extension, context, tenantid.
+                                                Empty (default) means no key.</para>
+                                        </description>
+                                </configOption>
+                        </configObject>
+                </configFile>
+        </configInfo>
+</docs>

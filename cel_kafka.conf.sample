@@ -1,0 +1,10 @@
+;
+; cel_kafka.conf
+;
+[global]
+;connection = my-kafka  ; Connection name in kafka.conf
+;topic = asterisk_cel   ; Topic name to publish to; defaults to asterisk_cel
+;key =                  ; CEL field to use as Kafka message key for partitioning.
+                        ; Valid values: uniqueid, linkedid, channel, accountcode,
+                        ; extension, context, tenantid.
+                        ; Empty (default) means no key.
