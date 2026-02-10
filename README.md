@@ -33,6 +33,7 @@ Each CEL event is enriched with system identification fields (`EntityID` and `Sy
   "user_field": "",
   "peer": "PJSIP/2001-00000002",
   "peer_account": "acct-200",
+  "tenant_id": "tenant-01",
   "extra": null,
   "EntityID": "00:11:22:33:44:55",
   "SystemName": "pbx-01"
